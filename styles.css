@@ -1,0 +1,61 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  padding-top: 56px;
+}
+.nav-link{
+  color: white;
+}
+.nav-link:hover{
+  color:orange;
+}
+.btn:hover{
+  background-color: white;
+  color: black;
+}
+.hero {
+  position: relative;
+  background-image: url("pic5.avif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero .container {
+  z-index: 1;
+}
+
+.hero-title,
+.hero-sub {
+  color: #fff;
+}
+
+/* Team photos: fill frame but keep faces */
+.team-photo {
+  object-fit: cover;
+  object-position: top center;
+}
+  .process-card{
+   border: 1px solid rgba(255,255,255,0.05);
+   border-radius: 18px;
+  
+  }
+ .service-card{
+   border-radius: 15px;
+   border: 1px solid grey;
+  }
+
+
+
+
+
+
